@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Drill 1</title>
+
+<style>
+        body{background-color: rgb(187, 142, 193);
+
+        }
+
+        #header{text-align: center; background-color: rgb(255, 251, 245);border-radius:20px; margin-left: 200px; margin-right: 200px;
+
+        }
+
+        #Go{color: rgb(132, 78, 120);
+
+         }
+        #purpl {
+            animation: purpl infinite 1s; float: right; margin-right: 100px;
+
+        }
+
+        @keyframes purpl {
+        100% {rotate: 90deg;}
+        }
+
+
+
+         #Main{float: left; margin-left: 30px; background-color: rgb(253, 228, 250); border-radius: 20px; text-align: center; width: 500px; height: 500px; 
+        }
+
+</style>
+</head>
+<body>
+
+    <h2 id="header"> Simple Average Calculator</h2>
+
+    <div class="col-md-4" class="container" >
+    <img id="purpl"  width="200" height="200" src="purpl.webp"class="image-fluid" alt=" a photo of a purple flower">
+    </div>
+    
+    <div class="col-md-6 mt-5" class="container" id="Main">
+
+    <br>     <br>
+
+
+    <p>Score 1:</p>
+    <input id="score1" type="text"> 
+
+    <p>Score 2:</p>
+    <input id="score2" type="text"> 
+    <br>    <br>
+    <button  id="Go" py-click="compute_average">COMPUTE</button>
+    
+    <p> Average: <span id="Average"></span></p>
+    <p> Passed? <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+
+     </div>
+
+</body>
+</html>
